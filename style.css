@@ -78,3 +78,12 @@ footer .copy{max-width:40rem;margin:2.2rem auto 0;padding-top:1.6rem;border-top:
 #redes .icono{display:block;width:2.6rem;height:2.6rem;margin:0 auto 1.6rem}
 #redes .tres div{border-top:0;padding-top:0}
 #redes .tres h3{padding-top:1.6rem;border-top:1px solid var(--azul)}
+html,body{overflow-x:hidden}
+@media(max-width:800px){
+.top{display:flex;justify-content:space-between;align-items:center}
+.logo{white-space:nowrap;font-size:1.6rem;text-align:left}
+.top .der{flex:0 0 auto}
+.top .btn{padding:.55rem 1.1rem;font-size:.7rem;white-space:nowrap}
+#redes .tres{gap:1.5rem}
+#redes .tres div{background:var(--cielo);padding:2rem 1.5rem}
+}
