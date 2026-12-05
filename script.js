@@ -1,4 +1,4 @@
-const WHATSAPP = '573000000000';
+const WHATSAPP = '573156900066';
 const MENSAJE = 'Hola, quiero reservar una moto acuática en El Makinon.';
 
 document.querySelectorAll('[data-wa]').forEach(a => {
